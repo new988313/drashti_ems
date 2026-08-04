@@ -1,0 +1,9 @@
+.hoverRow:hover {
+    background-color: #c2cddf;
+  }
+
+/* Dark theme for dashboard */
+.dark-theme .hoverRow:hover {
+  background-color: #2b3744 !important;
+  color: #ffffff !important;
+}

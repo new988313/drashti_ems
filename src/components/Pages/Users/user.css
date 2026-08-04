@@ -1,0 +1,51 @@
+.serachData {
+    padding: 18.5px 14px !important;
+  }
+  
+  .selectmonth {
+    padding-bottom: 10px;
+  }
+  
+  .header-red {
+    color: white;
+    background-color:#1B6E95 !important;
+  }
+   /* .MuiDataGrid-columnSeparator--sideRight */
+   .MuiDataGrid-columnSeparator--sideRight {
+    /* right: -12px; */
+    display: none !important;
+  }
+
+/* Set width to 50% only for the leave balance month/year filter */
+.leave-balance-month-filter .MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-fullWidth.MuiInputBase-formControl {
+  width: 50% !important;
+}
+
+/* Set width to 50% only for the salary slip tab's Select Month/Year filter */
+.salary-slip-month-filter .MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-fullWidth.MuiInputBase-formControl {
+  width: 50% !important;
+}
+
+/* Set width to 50% only for the leave tab's Select Month/Year filter */
+.leave-tab-month-filter .MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-fullWidth.MuiInputBase-formControl {
+  width: 78% !important;
+}
+
+/* Condensed search inputs across attendance/leave/salary tabs */
+.user-search-field .MuiInputBase-root .MuiInputBase-input {
+  height: 0.1876em !important;
+}
+
+/* Dark theme support */
+.dark-theme .header-red {
+  background-color: #1B6E95 !important;
+  color: #ffffff !important;
+}
+
+.makeStyles-qualificationSelect-154 {
+    margin-left: 15px !important;
+}
+
+  
+  
+  

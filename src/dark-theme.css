@@ -1,0 +1,1785 @@
+/* Dark Theme Styles */
+
+:root {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+/* Body and general background */
+body.dark-theme {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+  color-scheme: dark;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Main app container */
+.dark-theme .App {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Sidebar (Drawer) */
+.dark-theme .MuiDrawer-paper {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+  border-right: 1px solid #333 !important;
+}
+
+/* Sidebar list items */
+/* .dark-theme .MuiListItem-root {
+  color: #ffffff !important;
+} */
+
+.dark-theme .MuiListItem-root:hover {
+  background-color: #333 !important;
+}
+
+/* Active menu items */
+.dark-theme .slideractive,
+.dark-theme .activeMenuItem {
+  background-color: #333 !important;
+  color: #ffffff !important;
+}
+
+/* Main content area */
+.dark-theme .MuiPaper-root {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* Cards and containers */
+.dark-theme .MuiCard-root {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+  border: 1px solid #333 !important;
+}
+
+/* Text fields and inputs */
+.dark-theme .MuiInputBase-root {
+  background-color: #1c1c1c !important;
+  color: #ffffff !important;
+  border-color: #444444 !important;
+}
+
+.dark-theme .MuiInputBase-root .MuiInputBase-input {
+  color: #ffffff !important;
+  /* height: 0.1876em !important; */
+}
+
+.dark-theme .MuiInputBase-input::placeholder {
+  color: #bdbdbd !important;
+}
+
+.dark-theme .MuiOutlinedInput-root,
+.dark-theme .MuiFilledInput-root,
+.dark-theme .MuiTextField-root .MuiOutlinedInput-root {
+  background-color: #1c1c1c !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiOutlinedInput-notchedOutline,
+.dark-theme .MuiOutlinedInput-root .MuiOutlinedInput-notchedOutline,
+.dark-theme fieldset {
+  border-color: #4a4a4a !important;
+}
+
+.dark-theme .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline,
+.dark-theme .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #90caf9 !important;
+}
+
+.dark-theme .MuiFormLabel-root {
+  color: #c5c5c5 !important;
+}
+
+.dark-theme .MuiFormLabel-root.Mui-focused {
+  color: #90caf9 !important;
+}
+
+.dark-theme .MuiFormHelperText-root {
+  color: #e0e0e0 !important;
+}
+
+/* .dark-theme .MuiInputAdornment-root,
+.dark-theme .MuiSelect-icon,
+.dark-theme .MuiSvgIcon-root {
+  color: #e5e5e5 !important;
+} */
+
+.dark-theme .MuiSelect-select {
+  background-color: #1c1c1c !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiAutocomplete-paper,
+.dark-theme .MuiPaper-root.MuiAutocomplete-paper {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiAutocomplete-option[data-focus="true"],
+.dark-theme .MuiMenuItem-root.Mui-selected,
+.dark-theme .MuiMenuItem-root:hover {
+  background-color: #2f2f2f !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiMenu-paper,
+.dark-theme .MuiPopover-paper,
+.dark-theme .MuiList-root {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+  padding-top: 0px !important;
+}
+
+.dark-theme .MuiTooltip-arrow {
+  color: #333333 !important;
+}
+
+/* Buttons */
+/* .dark-theme .MuiButton-root {
+  color: #ffffff !important;
+} */
+
+/* .dark-theme .MuiButton-contained {
+  background-color: #0000000 !important;
+  color: #000000 !important;
+} */
+
+
+
+/* Tables */
+.dark-theme .MuiTable-root {
+  background-color: #252525 !important;
+  color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+}
+
+.dark-theme .MuiTableCell-root {
+  color: #ffffff !important;
+  border-bottom: 1px solid #ffffff !important;
+}
+
+.dark-theme .MuiTableHead-root .MuiTableCell-root {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+.dark-theme .MuiTablePagination-root,
+.dark-theme .MuiTablePagination-toolbar {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTablePagination-selectIcon {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTableSortLabel-root {
+  color: #e5e5e5 !important;
+}
+
+.dark-theme .MuiTableSortLabel-root.MuiTableSortLabel-active,
+.dark-theme .MuiTableSortLabel-root.MuiTableSortLabel-active .MuiTableSortLabel-icon {
+  color: #90caf9 !important;
+}
+
+.dark-theme .MuiTableRow-root.Mui-selected,
+.dark-theme .MuiTableRow-root.Mui-selected:hover {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+/* Dialogs and modals */
+.dark-theme .MuiDialog-paper {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* Tabs */
+.dark-theme .MuiTabs-root {
+  background-color: #1e1e1e !important;
+}
+
+.dark-theme .MuiTab-root {
+  color: #cccccc !important;
+}
+
+.dark-theme .MuiTab-root.Mui-selected {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTabs-indicator {
+  background-color: #90caf9 !important;
+}
+
+/* Tooltips */
+.dark-theme .MuiTooltip-tooltip {
+  background-color: #333 !important;
+  color: #ffffff !important;
+}
+
+/* Icons */
+.dark-theme .MuiIconButton-root {
+  color: #ffffff !important;
+}
+
+/* Typography */
+/* .dark-theme .MuiTypography-root {
+  color: #ffffff !important;
+} */
+
+.dark-theme .MuiTypography-colorTextSecondary {
+  color: #cccccc !important;
+}
+
+/* Links */
+.dark-theme a {
+  color: #90caf9 !important;
+}
+
+.dark-theme a:hover {
+  color: #64b5f6 !important;
+}
+
+/* Custom components */
+.dark-theme .container {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .root {
+  background-color: #121212 !important;
+}
+
+/* Timer component */
+.dark-theme .timer {
+  color: #ffffff !important;
+}
+
+/* Footer */
+.dark-theme .footer {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* Scrollbar */
+.dark-theme ::-webkit-scrollbar {
+  width: 4px;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb {
+  background: #555 !important;
+  border-radius: 10px;
+}
+
+/* Specific component overrides */
+.dark-theme .MuiAppBar-colorPrimary {
+  background-color: #1B6E95 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDrawer-paperAnchorLeft {
+  background-color: #1e1e1e !important;
+}
+
+/* Form elements */
+.dark-theme input,
+.dark-theme textarea,
+.dark-theme select {
+  background-color: #1e1e1e  !important;
+  color: #ffffff !important;
+  /* border: 1px solid #555 !important; */
+}
+
+.dark-theme input[type="date"],
+.dark-theme input[type="datetime-local"],
+.dark-theme input[type="time"],
+.dark-theme input[type="month"] {
+  color-scheme: dark;
+}
+
+.dark-theme input::placeholder,
+.dark-theme textarea::placeholder {
+  color: #cccccc !important;
+}
+
+.dark-theme input:-webkit-autofill,
+.dark-theme textarea:-webkit-autofill,
+.dark-theme select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #1c1c1c inset !important;
+  box-shadow: 0 0 0px 1000px #1c1c1c inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Breadcrumbs */
+.dark-theme .MuiBreadcrumbs-root {
+  color: #cccccc !important;
+}
+
+.dark-theme .MuiBreadcrumbs-separator {
+  color: #666 !important;
+}
+
+/* Chips */
+.dark-theme .MuiChip-root {
+  /* background-color: #333 !important; */
+  color: #ffffff !important;
+}
+
+/* Status chips specific colors in dark theme */
+.dark-theme .status-chip[data-status="Backlog"] {
+  background-color: #475569 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .status-chip[data-status="Planned"] {
+  background-color: #eab308 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .status-chip[data-status="In Progress"] {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .status-chip[data-status="Completed"] {
+  background-color: #16a34a !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .status-chip[data-status="Canceled"] {
+  background-color: #6b7280 !important;
+  color: #ffffff !important;
+}
+
+/* Alerts */
+.dark-theme .MuiAlert-root {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+  border: 1px solid #333 !important;
+}
+
+/* Pagination */
+.dark-theme .MuiPaginationItem-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiPaginationItem-root:hover {
+  background-color: #333 !important;
+}
+
+.dark-theme .MuiPaginationItem-root.Mui-selected {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+/* Loading indicators */
+.dark-theme .MuiCircularProgress-root {
+  color: #90caf9 !important;
+}
+
+/* Switches */
+.dark-theme .MuiSwitch-root .MuiSwitch-switchBase {
+  color: #555 !important;
+}
+
+.dark-theme .MuiSwitch-root .MuiSwitch-switchBase.Mui-checked {
+  color: #90caf9 !important;
+}
+
+.dark-theme .MuiSwitch-root .MuiSwitch-track {
+  background-color: #555 !important;
+}
+
+/* Custom slider active class */
+.dark-theme .slideractive {
+  background-color: #333 !important;
+  color: #ffffff !important;
+}
+
+/* Ensure text visibility */
+/* .dark-theme * {
+  color: #ffffff !important;
+} */
+
+/* Switch icons visibility in dark theme */
+.dark-theme .react-switch-handle {
+  background-color: #000 !important;
+}
+
+.dark-theme .react-switch-handle > * {
+  color: #4caf50 !important;
+}
+
+/* Override any light theme colors that might leak through */
+.dark-theme {
+  --primary-color: #90caf9;
+  --secondary-color: #f48fb1;
+  --background-color: #121212;
+  --surface-color: #1e1e1e;
+  --text-color: #ffffff;
+  --text-secondary: #cccccc;
+}
+
+/* Timer component dark mode styles */
+.dark-theme .in-btn {
+  background-color: white !important;
+  color: green !important;
+  border: 4px solid green !important;
+}
+
+.dark-theme .out-btn {
+  background-color: white !important;
+  color: red !important;
+  border: 4px solid red !important;
+}
+
+/* Project List dark mode styles */
+.dark-theme .dialog-actions {
+  background-color: #000000 !important;
+}
+
+.dark-theme .dialog-actions .MuiButton-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .dialog-actions .MuiButton-root:hover {
+  background-color: #333 !important;
+}
+
+/* DataGrid dark theme styles */
+.dark-theme .MuiDataGrid-root {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-cell {
+  color: #ffffff !important;
+  border-bottom: 1px solid #333 !important;
+}
+
+.dark-theme .MuiDataGrid-columnHeader {
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+.dark-theme .MuiDataGrid-columnHeaderTitle {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-footerContainer {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-toolbarContainer {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-toolbarContainer .MuiButton-text {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-toolbarContainer .MuiTextField-root {
+  border-color: #4a4a4a !important;
+}
+
+.dark-theme .MuiDataGrid-toolbarContainer input {
+  background-color: #1c1c1c !important;
+  color: #ffffff !important;
+}
+
+/* Header background for specific columns */
+.dark-theme .header-red {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+/* Leave row background */
+.dark-theme .MuiDataGrid-row.leave-row {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Table hover rows in dark mode */
+.dark-theme .hoverRow:hover,
+.dark-theme .MuiTableRow-root.MuiTableRow-hover:hover,
+.dark-theme tr:hover {
+  background-color: #2b3744 !important;
+  color: #ffffff !important;
+}
+
+/* Upcoming Holidays table header cells black background in dark theme */
+.dark-theme .holidayLeavesCard .pendingLeavesTableHeaderCell {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Keep black text for specific buttons in dark theme */
+.dark-theme .keep-black-text {
+  color: black !important;
+}
+
+/* Snackbar / Toast */
+.dark-theme .MuiSnackbarContent-root {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* Chips & badges */
+.dark-theme .MuiChip-deleteIcon {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiBadge-badge {
+  background-color: #ff5722 !important;
+  color: #000000 !important;
+  font-weight: bold !important;
+}
+
+/* Accordions */
+.dark-theme .MuiAccordionSummary-root,
+.dark-theme .MuiAccordionDetails-root {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* Pickers */
+.dark-theme .MuiPickersToolbar-toolbar,
+.dark-theme .MuiPickersBasePicker-container {
+  background-color: #1b1b1b !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiPickersDay-daySelected,
+.dark-theme .MuiPickersDay-daySelected:hover {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiPickersCalendarHeader-switchHeader {
+  color: #ffffff !important;
+}
+
+/* Cards inside dashboard sections */
+.dark-theme .MuiPaper-elevation1,
+.dark-theme .MuiPaper-elevation2,
+.dark-theme .MuiPaper-elevation3 {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* ========================================
+   React Draft WYSIWYG Editor Dark Theme
+   ======================================== */
+
+/* Main editor wrapper */
+.dark-theme .rdw-editor-wrapper {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #444 !important;
+}
+
+/* Toolbar container */
+.dark-theme .rdw-editor-toolbar {
+  background-color: #2a2a2a !important;
+  border: 1px solid #444 !important;
+  border-bottom: 1px solid #555 !important;
+  padding: 8px 5px;
+  margin-bottom: 0;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+
+/* Toolbar option buttons */
+.dark-theme .rdw-option-wrapper {
+  background-color: #333 !important;
+  border: 1px solid #555 !important;
+  color: #e0e0e0 !important;
+  min-width: 25px;
+  height: 25px;
+  border-radius: 3px;
+  margin: 0 2px;
+}
+
+.dark-theme .rdw-option-wrapper:hover {
+  background-color: #444 !important;
+  border-color: #666 !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.3) !important;
+}
+
+.dark-theme .rdw-option-wrapper:active,
+.dark-theme .rdw-option-active {
+  background-color: #1b6e95 !important;
+  border-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+/* Toolbar icons - make them visible (all types) */
+.dark-theme .rdw-option-wrapper img,
+.dark-theme .rdw-dropdown-wrapper img,
+.dark-theme .rdw-option-wrapper svg,
+.dark-theme .rdw-dropdown-wrapper svg {
+  filter: invert(1) brightness(1.2) !important;
+}
+
+.dark-theme .rdw-option-active img,
+.dark-theme .rdw-option-active svg {
+  filter: invert(1) brightness(2) !important;
+}
+
+/* Ensure all icons and their paths are visible */
+.dark-theme .rdw-option-wrapper svg path,
+.dark-theme .rdw-dropdown-wrapper svg path {
+  fill: currentColor !important;
+}
+
+/* Make sure icon containers don't have conflicting styles */
+.dark-theme .rdw-option-wrapper > *,
+.dark-theme .rdw-dropdown-wrapper > * {
+  color: inherit !important;
+}
+
+/* Dropdown wrapper */
+.dark-theme .rdw-dropdown-wrapper {
+  background-color: #333 !important;
+  border: 1px solid #555 !important;
+  color: #e0e0e0 !important;
+  border-radius: 3px;
+  height: 25px;
+  min-width: 50px;
+}
+
+.dark-theme .rdw-dropdown-wrapper:hover {
+  background-color: #444 !important;
+  border-color: #666 !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.3) !important;
+}
+
+.dark-theme .rdw-dropdown-wrapper:focus,
+.dark-theme .rdw-dropdown-wrapper:active {
+  background-color: #444 !important;
+  border-color: #1b6e95 !important;
+}
+
+/* Dropdown selected text */
+.dark-theme .rdw-dropdown-selectedtext {
+  color: #e0e0e0 !important;
+  font-size: 13px;
+}
+
+/* Dropdown carets */
+.dark-theme .rdw-dropdown-carettoopen {
+  border-top: 4px solid #e0e0e0 !important;
+  border-left: 4px solid transparent !important;
+  border-right: 4px solid transparent !important;
+}
+
+.dark-theme .rdw-dropdown-carettoclose {
+  border-bottom: 4px solid #e0e0e0 !important;
+  border-left: 4px solid transparent !important;
+  border-right: 4px solid transparent !important;
+}
+
+/* Dropdown options panel */
+.dark-theme .rdw-dropdown-optionwrapper {
+  background-color: #2a2a2a !important;
+  border: 1px solid #555 !important;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4) !important;
+  overflow: auto;
+  max-height: 250px;
+  z-index: 100;
+}
+
+.dark-theme .rdw-dropdownoption-default {
+  background-color: #2a2a2a !important;
+  color: #e0e0e0 !important;
+  padding: 6px 10px;
+}
+
+.dark-theme .rdw-dropdownoption-highlighted {
+  background-color: #3d3d3d !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .rdw-dropdownoption-active {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+/* Editor main content area */
+.dark-theme .rdw-editor-main {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  padding: 10px;
+  min-height: 200px;
+}
+
+.dark-theme .DraftEditor-root {
+  background-color: transparent !important;
+  color: #e0e0e0 !important;
+}
+
+.dark-theme .DraftEditor-editorContainer {
+  background-color: transparent !important;
+}
+
+.dark-theme .public-DraftEditor-content {
+  color: #e0e0e0 !important;
+}
+
+.dark-theme .public-DraftEditorPlaceholder-root {
+  color: #777 !important;
+}
+
+.dark-theme .public-DraftStyleDefault-block {
+  color: #e0e0e0 !important;
+}
+
+/* Text formatting styles */
+.dark-theme .public-DraftStyleDefault-orderedListItem,
+.dark-theme .public-DraftStyleDefault-unorderedListItem {
+  color: #e0e0e0 !important;
+}
+
+/* Link modal */
+.dark-theme .rdw-link-modal {
+  background-color: #2a2a2a !important;
+  border: 1px solid #555 !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+  border-radius: 4px;
+  padding: 15px;
+}
+
+.dark-theme .rdw-link-modal-label {
+  color: #e0e0e0 !important;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.dark-theme .rdw-link-modal-input {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 3px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.dark-theme .rdw-link-modal-input:focus {
+  border-color: #1b6e95 !important;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(27, 110, 149, 0.2) !important;
+}
+
+.dark-theme .rdw-link-modal-input::placeholder {
+  color: #777 !important;
+}
+
+.dark-theme .rdw-link-modal-btn {
+  background-color: #333 !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 3px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.dark-theme .rdw-link-modal-btn:hover {
+  background-color: #444 !important;
+  border-color: #666 !important;
+}
+
+.dark-theme .rdw-link-modal-btn:disabled {
+  background-color: #222 !important;
+  color: #666 !important;
+  cursor: not-allowed;
+}
+
+/* Embedded modal */
+.dark-theme .rdw-embedded-modal {
+  background-color: #2a2a2a !important;
+  border: 1px solid #555 !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+  border-radius: 4px;
+  padding: 15px;
+}
+
+.dark-theme .rdw-embedded-modal-header {
+  color: #e0e0e0 !important;
+}
+
+.dark-theme .rdw-embedded-modal-header-option {
+  color: #e0e0e0 !important;
+  background-color: #333 !important;
+  border: 1px solid #555 !important;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.dark-theme .rdw-embedded-modal-header-option:hover {
+  background-color: #444 !important;
+}
+
+.dark-theme .rdw-embedded-modal-header-label {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .rdw-embedded-modal-link-section {
+  background-color: #2a2a2a !important;
+}
+
+.dark-theme .rdw-embedded-modal-link-input {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 3px;
+  padding: 6px 10px;
+}
+
+.dark-theme .rdw-embedded-modal-link-input:focus {
+  border-color: #1b6e95 !important;
+  outline: none;
+}
+
+.dark-theme .rdw-embedded-modal-btn {
+  background-color: #333 !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 3px;
+  padding: 6px 12px;
+}
+
+.dark-theme .rdw-embedded-modal-btn:hover {
+  background-color: #444 !important;
+}
+
+.dark-theme .rdw-embedded-modal-btn:disabled {
+  background-color: #222 !important;
+  color: #666 !important;
+}
+
+/* Image modal */
+.dark-theme .rdw-image-modal {
+  background-color: #2a2a2a !important;
+  border: 1px solid #555 !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+  border-radius: 4px;
+  padding: 15px;
+}
+
+.dark-theme .rdw-image-modal-header {
+  color: #e0e0e0 !important;
+}
+
+.dark-theme .rdw-image-modal-header-option {
+  color: #e0e0e0 !important;
+  background-color: #333 !important;
+  border: 1px solid #555 !important;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.dark-theme .rdw-image-modal-header-option:hover {
+  background-color: #444 !important;
+}
+
+.dark-theme .rdw-image-modal-header-label {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .rdw-image-modal-upload-option {
+  background-color: #2a2a2a !important;
+  color: #e0e0e0 !important;
+}
+
+.dark-theme .rdw-image-modal-upload-option-label {
+  background-color: #333 !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 3px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.dark-theme .rdw-image-modal-upload-option-label:hover {
+  background-color: #444 !important;
+}
+
+.dark-theme .rdw-image-modal-url-section {
+  background-color: #2a2a2a !important;
+}
+
+.dark-theme .rdw-image-modal-url-input {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 3px;
+  padding: 6px 10px;
+}
+
+.dark-theme .rdw-image-modal-url-input:focus {
+  border-color: #1b6e95 !important;
+  outline: none;
+}
+
+.dark-theme .rdw-image-modal-btn {
+  background-color: #333 !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 3px;
+  padding: 6px 12px;
+}
+
+.dark-theme .rdw-image-modal-btn:hover {
+  background-color: #444 !important;
+}
+
+.dark-theme .rdw-image-modal-btn:disabled {
+  background-color: #222 !important;
+  color: #666 !important;
+}
+
+.dark-theme .rdw-image-modal-size-input {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 3px;
+  padding: 4px 8px;
+}
+
+/* Emoji modal */
+.dark-theme .rdw-emoji-modal {
+  background-color: #2a2a2a !important;
+  border: 1px solid #555 !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+  border-radius: 4px;
+}
+
+.dark-theme .rdw-emoji-modal-header {
+  background-color: #2a2a2a !important;
+  border-bottom: 1px solid #555 !important;
+  display: flex;
+  align-items: center;
+}
+
+.dark-theme .rdw-emoji-modal-header-option {
+  background-color: transparent !important;
+  border: none !important;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dark-theme .rdw-emoji-modal-header-option.rdw-emoji-modal-header-option-active {
+  background-color: #3d3d3d !important;
+  border-bottom: 2px solid #1b6e95 !important;
+}
+
+.dark-theme .rdw-emoji-modal-header-option img {
+  filter: invert(1) !important;
+}
+
+.dark-theme .rdw-emoji-modal-list {
+  background-color: #2a2a2a !important;
+  overflow-y: auto;
+}
+
+.dark-theme .rdw-emoji-icon {
+  border: 1px solid transparent !important;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.dark-theme .rdw-emoji-icon:hover {
+  background-color: #3d3d3d !important;
+  border: 1px solid #555 !important;
+  border-radius: 4px;
+}
+
+/* Emoji Picker Search Bar */
+.dark-theme .rdw-emoji-modal-search-option {
+    background-color: #1e1e1e !important;
+    color: #ffffff !important;
+    border: 1px solid #555 !important;
+    margin: 10px;
+    padding: 8px;
+    border-radius: 4px;
+    width: calc(100% - 20px);
+}
+
+.dark-theme .rdw-emoji-modal-search-option:focus {
+    border-color: #1b6e95 !important;
+    outline: none;
+}
+
+/* Emoji Picker Categories */
+.dark-theme .rdw-emoji-modal-header-label {
+    color: #e0e0e0 !important;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Color picker modal */
+.dark-theme .rdw-colorpicker-modal {
+  background-color: #2a2a2a !important;
+  border: 1px solid #555 !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.dark-theme .rdw-colorpicker-modal-header {
+  color: #e0e0e0 !important;
+}
+
+.dark-theme .rdw-colorpicker-modal-style-label {
+  color: #e0e0e0 !important;
+  font-size: 13px;
+}
+
+.dark-theme .rdw-colorpicker-option {
+  border: 1px solid #555 !important;
+  cursor: pointer;
+}
+
+.dark-theme .rdw-colorpicker-option:hover {
+  box-shadow: 0 0 0 2px #1b6e95 !important;
+}
+
+.dark-theme .rdw-colorpicker-option-active {
+  box-shadow: 0 0 0 2px #1b6e95 !important;
+}
+
+/* Text selection in editor */
+.dark-theme .DraftEditor-root ::selection {
+  background-color: rgba(27, 110, 149, 0.4) !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .DraftEditor-root ::-moz-selection {
+  background-color: rgba(27, 110, 149, 0.4) !important;
+  color: #ffffff !important;
+}
+
+/* Separator in toolbar */
+.dark-theme .rdw-editor-toolbar .rdw-inline-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-block-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-fontsize-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-fontfamily-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-list-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-text-align-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-colorpicker-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-link-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-embedded-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-emoji-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-image-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-remove-wrapper,
+.dark-theme .rdw-editor-toolbar .rdw-history-wrapper {
+  margin-bottom: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  margin-right: 4px !important;
+}
+
+/* Ensure all text in editor is visible */
+.dark-theme .rdw-editor-main * {
+  color: inherit;
+}
+
+/* Links in editor content */
+.dark-theme .rdw-editor-main a {
+  color: #64b5f6 !important;
+  text-decoration: underline;
+}
+
+.dark-theme .rdw-editor-main a:hover {
+  color: #90caf9 !important;
+}
+
+/* Code blocks in editor */
+.dark-theme .rdw-editor-main pre {
+  background-color: #2a2a2a !important;
+  border: 1px solid #555 !important;
+  color: #e0e0e0 !important;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+/* Blockquotes in editor */
+.dark-theme .rdw-editor-main blockquote {
+  border-left: 3px solid #1b6e95 !important;
+  background-color: #2a2a2a !important;
+  color: #e0e0e0 !important;
+  padding: 10px 15px;
+  margin: 10px 0;
+}
+
+/* ========================================
+   Leave Ticket Table Row Colors Dark Theme
+   ======================================== */
+
+/* Override the inline styles for leave ticket rows in dark mode */
+/* Override the inline styles for leave ticket rows in dark mode */
+/* .dark-theme .Ticketmodule table tbody tr {
+  color: #000000 !important;
+} */
+
+/* Ensure text remains dark/readable on colored status backgrounds, BUT exclude the no-data message */
+/* Old rule removed - moved to end of file for better organization and specificity */
+
+/* Ensure text remains dark/readable on colored status backgrounds */
+/* .dark-theme .Ticketmodule table tbody tr td {
+  color: #000000 !important;
+} */
+
+/* Fix action icons color to be visible on colored backgrounds */
+.dark-theme .Ticketmodule table tbody tr td svg,
+.dark-theme .Ticketmodule table tbody tr td i,
+.dark-theme .Ticketmodule table tbody tr .MuiIconButton-root,
+.dark-theme .Ticketmodule table tbody tr .MuiSvgIcon-root {
+  color: #1b6e95 !important;
+} 
+
+/* Specific icon colors for better visibility */
+.dark-theme .Ticketmodule table tbody tr .fa-check-square,
+.dark-theme .Ticketmodule table tbody tr .far.fa-check-square {
+  color: #0a8f45 !important;
+}
+
+.dark-theme .Ticketmodule table tbody tr .fa-window-close,
+.dark-theme .Ticketmodule table tbody tr .fas.fa-window-close,
+.dark-theme .Ticketmodule table tbody tr .fa-times-circle,
+.dark-theme .Ticketmodule table tbody tr .fas.fa-times-circle {
+  color: #dc3545 !important;
+}
+
+.dark-theme .Ticketmodule table tbody tr .fa-edit,
+.dark-theme .Ticketmodule table tbody tr .fa.fa-edit {
+  color: #1b6e95 !important;
+}
+
+.dark-theme .Ticketmodule table tbody tr .fa-ban,
+.dark-theme .Ticketmodule table tbody tr .fa.fa-ban {
+  color: #ff6b6b !important;
+}
+
+.dark-theme .Ticketmodule table tbody tr .fa-info-circle,
+.dark-theme .Ticketmodule table tbody tr .fa.fa-info-circle {
+  color: #17a2b8 !important;
+}
+
+/* Ensure checkbox labels are visible */
+.dark-theme .Ticketmodule .wrap-check-20 {
+  filter: none !important;
+}
+
+/* Dashboard dialog dark mode */
+.dark-theme .MuiDialog-paper table {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDialog-paper table td,
+.dark-theme .MuiDialog-paper table th {
+  color: #ffffff !important;
+  border-color: #444 !important;
+}
+
+.dark-theme .MuiDialog-paper table td b,
+.dark-theme .MuiDialog-paper table th b {
+  color: #ffffff !important;
+}
+
+/* Status labels in dark theme */
+.dark-theme span[style*="color: green"],
+.dark-theme span[style*="color: orange"],
+.dark-theme span[style*="color: red"] {
+  filter: brightness(1.3) !important;
+}
+
+/* Task/Project Editor wrapper borders */
+.dark-theme div[style*="border: 1px solid #ccc"] {
+  border-color: #555 !important;
+}
+
+/* Search suggestions dropdown */
+.dark-theme .MuiPaper-root[style*="position: absolute"] {
+  background-color: #1e1e1e !important;
+  border-color: #444 !important;
+}
+
+.dark-theme .MuiPaper-root .MuiMenuItem-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiPaper-root .MuiMenuItem-root:hover {
+  background-color: #2f2f2f !important;
+}
+
+/* Loading and empty state messages */
+.dark-theme p {
+  color: inherit;
+}
+
+.dark-theme .MuiTypography-body2,
+.dark-theme .MuiTypography-body1,
+.dark-theme .MuiTypography-caption {
+  color: inherit;
+}
+
+/* Improve visibility of colored status text */
+.dark-theme span[style*="color"] {
+  opacity: 1 !important;
+}
+
+/* Filter modal and dialog content */
+.dark-theme .MuiDialogContent-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiFormControl-root label {
+  color: #c5c5c5 !important;
+}
+
+/* Better visibility for disabled elements */
+.dark-theme .MuiButton-root.Mui-disabled {
+  color: #666666 !important;
+}
+
+.dark-theme .MuiInputBase-root.Mui-disabled {
+  color: #888888 !important;
+}
+
+/* Read more links */
+.dark-theme span[style*="color: #1b6e95"][style*="cursor: pointer"] {
+  color: #90caf9 !important;
+}
+
+/* CircularProgress / Loading spinners */
+.dark-theme .MuiCircularProgress-svg {
+  color: #90caf9 !important;
+}
+
+/* General text elements */
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme h4,
+.dark-theme h5,
+.dark-theme h6 {
+  color: #ffffff;
+}
+
+/* SweetAlert dark mode support */
+.dark-theme .swal-modal {
+  background-color: #1e1e1e !important;
+  border: 1px solid #444 !important;
+}
+
+.dark-theme .swal-title,
+.dark-theme .swal-text {
+  color: #ffffff !important;
+}
+
+.dark-theme .swal-button {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .swal-button:not([disabled]):hover {
+  background-color: #155a7a !important;
+}
+
+/* Badge and notification counters */
+.dark-theme .MuiBadge-colorInfo {
+  background-color: #0288d1 !important;
+  color: #ffffff !important;
+}
+
+/* Date picker dark mode */
+.dark-theme .MuiPickersDay-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiPickersDay-root.Mui-selected {
+  background-color: #1b6e95 !important;
+}
+
+/* Profile completion circle */
+.dark-theme .MuiLinearProgress-root {
+  background-color: #333 !important;
+}
+
+.dark-theme .MuiLinearProgress-bar {
+  background-color: #90caf9 !important;
+}
+
+/* Stepper and navigation */
+.dark-theme .MuiMobileStepper-root {
+  background-color: #1e1e1e !important;
+}
+
+.dark-theme .MuiMobileStepper-dot {
+  background-color: #555 !important;
+}
+
+.dark-theme .MuiMobileStepper-dotActive {
+  background-color: #90caf9 !important;
+}
+
+/* Search paper/dropdown positioning */
+.dark-theme Paper[style*="position: 'absolute'"] {
+  background-color: #1e1e1e !important;
+  border: 1px solid #444 !important;
+}
+
+/* Breadcrumb styling */
+.dark-theme nav[aria-label="breadcrumb"] {
+  color: #ffffff !important;
+}
+
+.dark-theme nav[aria-label="breadcrumb"] a {
+  color: #90caf9 !important;
+}
+
+/* Ensure all borders are visible in dark mode */
+.dark-theme [style*="border"][style*="#ddd"],
+.dark-theme [style*="border"][style*="#ccc"],
+.dark-theme [style*="border"][style*="#e0e0e0"] {
+  border-color: #555 !important;
+}
+
+/* Fix hardcoded white/black backgrounds */
+.dark-theme [style*="background-color: white"],
+.dark-theme [style*="background-color: #fff"],
+.dark-theme [style*="background-color: #ffffff"] {
+  background-color: #1e1e1e !important;
+}
+
+/* Fix hardcoded black text on light backgrounds */
+.dark-theme [style*="color: black"],
+.dark-theme [style*="color: #000"],
+.dark-theme [style*="color: #000000"] {
+  color: #000 !important;
+  background-color :#ffffff !important;
+}
+
+/* Search field backgrounds in dark mode */
+.dark-theme input[style*="backgroundColor: 'lightgray'"],
+.dark-theme .MuiInputBase-root[style*="backgroundColor"][style*="lightgray"] {
+  background-color: #2a2a2a !important;
+}
+
+.dark-theme .MuiInputLabel-root[style*="color: '#1b6e95'"] {
+  color: #90caf9 !important;
+}
+
+/* Profile completion percentage colors */
+.dark-theme Typography[style*="color: #52C41A"],
+.dark-theme span[style*="color: #52C41A"],
+.dark-theme .MuiTypography-root[style*="color: #52C41A"] {
+  color: #73d13d !important;
+}
+
+.dark-theme Typography[style*="color: #FFA500"],
+.dark-theme span[style*="color: #FFA500"],
+.dark-theme .MuiTypography-root[style*="color: #FFA500"] {
+  color: #ffc53d !important;
+}
+
+.dark-theme Typography[style*="color: #aaa20b"],
+.dark-theme span[style*="color: #aaa20b"],
+.dark-theme .MuiTypography-root[style*="color: #aaa20b"] {
+  color: #d4b106 !important;
+}
+
+.dark-theme Typography[style*="color: #FF4D4F"],
+.dark-theme span[style*="color: #FF4D4F"],
+.dark-theme .MuiTypography-root[style*="color: #FF4D4F"] {
+  color: #ff7875 !important;
+}
+
+/* Override all lightgray backgrounds in search fields */
+.dark-theme .MuiOutlinedInput-root[style*="lightgray"],
+.dark-theme .MuiInputBase-root > div[style*="backgroundColor"][style*="lightgray"],
+.dark-theme input[type="text"][style*="backgroundColor: 'lightgray'"] {
+  background-color: #2a2a2a !important;
+}
+
+/* Fix border colors in dialogs */
+.dark-theme div[style*="borderTop: \"1px solid #e0e0e0\""],
+.dark-theme div[style*="border-top: 1px solid #e0e0e0"] {
+  border-color: #444 !important;
+}
+
+/* Fix profile photo borders */
+.dark-theme img[style*="border: '2px dashed #ccc'"],
+.dark-theme .MuiBox-root img[alt="User"] {
+  border-color: #666 !important;
+}
+
+/* Paper suggestions dropdown */
+.dark-theme .MuiPaper-root[style*="position"] .MuiListItem-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiPaper-root[style*="position"] .MuiListItem-root:hover {
+  background-color: #333 !important;
+}
+
+/* Enhanced pagination dark theme support */
+.dark-theme .MuiTablePagination-select,
+.dark-theme .MuiNativeSelect-select,
+.dark-theme .MuiSelect-nativeInput {
+  color: #ffffff !important;
+  background-color: #121212 !important;
+}
+
+.dark-theme .MuiTablePagination-select:focus,
+.dark-theme .MuiNativeSelect-select:focus {
+  background-color: #2a2a2a !important;
+}
+
+/* DataGrid specific dark theme */
+.dark-theme .MuiDataGrid-root .MuiDataGrid-cell:focus,
+.dark-theme .MuiDataGrid-root .MuiDataGrid-cell:focus-within {
+  outline: 1px solid #90caf9 !important;
+}
+
+.dark-theme .MuiDataGrid-root .MuiDataGrid-columnHeader:focus,
+.dark-theme .MuiDataGrid-root .MuiDataGrid-columnHeader:focus-within {
+  outline: 1px solid #90caf9 !important;
+}
+
+/* Table row striping in dark mode */
+.dark-theme .MuiTableBody-root .MuiTableRow-root:nth-of-type(even) {
+  background-color: #1e1e1e !important;
+}
+
+.dark-theme .MuiTableBody-root .MuiTableRow-root:nth-of-type(odd) {
+  background-color: #252525 !important;
+}
+
+/* Ensure proper text color in all table cells */
+.dark-theme .MuiTableCell-body,
+.dark-theme .MuiTableCell-footer {
+  color: #ffffff !important;
+}
+
+/* Export button and menu dark theme */
+.dark-theme .MuiIconButton-root span {
+  color: inherit !important;
+}
+
+/* Ensure text remains dark/readable on colored status backgrounds, BUT exclude the no-data message */
+/* Ensure text remains dark/readable on colored status backgrounds, BUT exclude the no-data message */
+/* .dark-theme .Ticketmodule table tbody tr td:not(.no-data-message):not(#no-data-cell):not(#no-data-cell-2) {
+  color: #000000 !important;
+} */
+
+/* No data found message - High specificity to override generic table cell rules */
+.dark-theme .MuiDataGrid-overlay,
+.dark-theme .MuiTableCell-root[align="center"],
+.dark-theme .MuiTableRow-root .MuiTableCell-root[align="center"],
+.dark-theme .Ticketmodule table tbody tr td.no-data-message,
+.dark-theme #no-data-cell,
+.dark-theme #no-data-cell-2,
+.dark-theme .no-data-message {
+  color: #ffffff !important;
+  background-color: #1e1e1e !important;
+}
+
+.dark-theme .Ticketmodule table tbody tr td.no-data-message,
+.dark-theme #no-data-cell,
+.dark-theme #no-data-cell-2 {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme #no-data-cell span,
+.dark-theme #no-data-cell-2 span,
+.dark-theme .no-data-message span {
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+/* Scrollbar dark theme */
+.dark-theme ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.dark-theme ::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 6px;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Input adornment icons */
+.dark-theme .MuiInputAdornment-root .MuiSvgIcon-root {
+  color: #ffffff !important;
+}
+
+/* Month/Year picker dark theme */
+.dark-theme input[type="Month"],
+.dark-theme input[type="month"] {
+  color-scheme: dark;
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+}
+
+/* Table header color for all tables in dark mode */
+.dark-theme .MuiTableHead-root .MuiTableCell-head,
+.dark-theme .header-red {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+/* DataGrid header color in dark mode */
+.dark-theme .MuiDataGrid-columnHeaders,
+.dark-theme .MuiDataGrid-columnHeader {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+/* SweetAlert Dark Theme Overrides */
+.dark-theme .swal-modal {
+    background-color: #1e1e1e !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark-theme .swal-overlay {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.dark-theme .swal-title {
+    color: #ffffff !important;
+}
+
+.dark-theme .swal-text {
+    color: #e2e8f0 !important;
+}
+
+/* Fix the white background behind the success icon animation */
+.dark-theme .swal-icon--success:before,
+.dark-theme .swal-icon--success:after,
+.dark-theme .swal-icon--success__hide-corners {
+    background-color: #1e1e1e !important;
+}
+
+.dark-theme .swal-icon--success {
+    border-color: #a5dc86 !important;
+}
+
+.dark-theme .swal-button {
+    background-color: #1B6E95 !important;
+    color: #ffffff !important;
+}
+
+.dark-theme .swal-button:not([disabled]):hover {
+    background-color: #155a7d !important;
+}
+
+.dark-theme .swal-footer {
+    background-color: transparent !important;
+    margin-top: 32px !important;
+}
+
+/* Custom SweetAlert button styles for timer popup */
+.dark-theme .swal-modal .swal-stay-in-btn {
+    background-color: white !important;
+    color: green !important;
+    border: 2px solid #4CAF50 !important;
+    box-shadow: none !important;
+    outline: none !important;
+    -webkit-tap-highlight-color: transparent !important;
+}
+
+.dark-theme .swal-modal .swal-stay-out-btn {
+    background-color: white !important;
+    color: red !important;
+    border: 2px solid #f44336 !important;
+    box-shadow: none !important;
+    outline: none !important;
+    -webkit-tap-highlight-color: transparent !important;
+}
+
+.dark-theme .swal-modal .swal-stay-in-btn:hover,
+.dark-theme .swal-modal .swal-stay-in-btn:focus,
+.dark-theme .swal-modal .swal-stay-in-btn:active {
+    /* background-color: #4CAF50 !important; */
+    color: white !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3) !important;
+    outline: none !important;
+    border-color: #4CAF50 !important;
+    -webkit-tap-highlight-color: transparent !important;
+}
+
+.dark-theme .swal-modal .swal-stay-out-btn:hover,
+.dark-theme .swal-modal .swal-stay-out-btn:focus,
+.dark-theme .swal-modal .swal-stay-out-btn:active {
+    background-color: #f44336 !important;
+    color: white !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 8px rgba(244, 67, 54, 0.3) !important;
+    outline: none !important;
+    border-color: #f44336 !important;
+    -webkit-tap-highlight-color: transparent !important;
+}
+
+
+/* DataGrid Filter Panel Dark Theme */
+.dark-theme .MuiDataGrid-filterForm {
+  background-color: #1e1e1e !important;
+}
+
+.dark-theme .MuiDataGrid-panel {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-paper {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* Filter dropdowns and inputs */
+.dark-theme .MuiDataGrid-filterForm .MuiInputBase-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-filterForm .MuiInputBase-root:before {
+  border-bottom-color: #555 !important;
+}
+
+.dark-theme .MuiDataGrid-filterForm .MuiInputBase-root:after {
+  border-bottom-color: #1b6e95 !important;
+}
+
+.dark-theme .MuiDataGrid-filterForm .MuiNativeSelect-select,
+.dark-theme .MuiDataGrid-filterForm .MuiSelect-select {
+  color: #ffffff !important;
+  background-color: transparent !important;
+}
+
+.dark-theme .MuiDataGrid-filterForm .MuiSvgIcon-root {
+  color: #ffffff !important;
+}
+
+/* Filter panel close button */
+.dark-theme .MuiDataGrid-panel .MuiIconButton-root {
+  color: #ffffff !important;
+}
+
+/* Dropdown menus within filter panel */
+.dark-theme .MuiMenu-paper {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+  border: 1px solid #444 !important;
+}
+
+.dark-theme .MuiMenuItem-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiMenuItem-root:hover,
+.dark-theme .MuiMenuItem-root.Mui-selected,
+.dark-theme .MuiMenuItem-root.Mui-selected:hover {
+  background-color: #333 !important;
+}
+
+/* Link operator selector (And/Or) */
+.dark-theme .MuiDataGrid-filterForm .MuiInputLabel-root {
+  color: #b0b0b0 !important;
+}
+
+/* Value input placeholder */
+.dark-theme .MuiDataGrid-filterForm input::placeholder {
+  color: #888 !important;
+  opacity: 1 !important;
+}
+
+/* Notification group headers in dark mode */
+.dark-theme .notification-group-header {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .notification-group-title {
+  color: #ffffff !important;
+}
+
+.dark-theme .notification-group-header .MuiTypography-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .notification-group-header .MuiIconButton-root {
+  color: #ffffff !important;
+}
+
+/* Chart.js legend labels in dark mode */
+.dark-theme canvas + ul,
+.dark-theme .chartjs-legend,
+.dark-theme canvas[data-chartjs] + ul {
+  color: #ffffff !important;
+}
+
+.dark-theme canvas + ul li,
+.dark-theme .chartjs-legend li,
+.dark-theme canvas[data-chartjs] + ul li {
+  color: #ffffff !important;
+}
+
+.dark-theme canvas + ul li span,
+.dark-theme .chartjs-legend li span,
+.dark-theme canvas[data-chartjs] + ul li span {
+  color: #ffffff !important;
+}
+
+/* Chart.js legend text color override */
+.dark-theme .chartjs-render-monitor + ul li,
+.dark-theme .chartjs-render-monitor + ul li span {
+  color: #ffffff !important;
+}
+
+/* Chart.js canvas container - ensure legend text is visible */
+.dark-theme .graphresponsive canvas ~ *,
+.dark-theme .graphresponsive + * {
+  color: #ffffff !important;
+}
+
+/* Chart.js legend items - target all possible legend containers */
+.dark-theme div[style*="position: relative"] ul li,
+.dark-theme div[style*="position:relative"] ul li {
+  color: #ffffff !important;
+}
+
+.dark-theme div[style*="position: relative"] ul li span,
+.dark-theme div[style*="position:relative"] ul li span {
+  color: #ffffff !important;
+}

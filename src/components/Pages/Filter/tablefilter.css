@@ -1,0 +1,331 @@
+.serachData {
+  padding: 18.5px 14px !important;
+}
+
+.selectmonth {
+  padding-bottom: 10px;
+}
+
+.header-red {
+  color: white;
+  background-color:#1B6E95 !important;
+}
+ /* .MuiDataGrid-columnSeparator--sideRight */
+ .MuiDataGrid-columnSeparator--sideRight {
+  /* right: -12px; */
+  display: none !important;
+}
+
+
+.wrap-check-53 .switch {
+  display: none;
+}
+
+.wrap-check-53 .switch + label {
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -ms-flex-align: center;
+  align-items: center;
+  color: 
+#78768d;
+  cursor: pointer;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  line-height: 15px;
+  position: relative;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.wrap-check-53 .switch + label::before,
+.wrap-check-53 .switch + label::after {
+  content: '';
+  display: block;
+}
+
+.wrap-check-53 .switch + label::before {
+  background-color: 
+#05012c;
+  border-radius: 500px;
+  height: 15px;
+  margin-right: 8px;
+  -webkit-transition: background-color 0.125s ease-out;
+  transition: background-color 0.125s ease-out;
+  width: 25px;
+}
+
+.wrap-check-53 .switch + label::after {
+  background-color: 
+#fff;
+  border-radius: 13px;
+  box-shadow: 0 3px 1px 0 
+rgba(37, 34, 71, 0.05), 0 2px 2px 0 
+rgba(37, 34, 71, 0.1), 0 3px 3px 0 
+rgba(37, 34, 71, 0.05);
+  height: 13px;
+  left: 1px;
+  position: absolute;
+  top: 1px;
+  -webkit-transition: -webkit-transform 0.125s ease-out;
+  transition: -webkit-transform 0.125s ease-out;
+  transition: transform 0.125s ease-out;
+  transition: transform 0.125s ease-out, -webkit-transform 0.125s ease-out;
+  width: 13px;
+}
+
+.wrap-check-53 .switch + label .switch-x-text {
+  display: block;
+  margin-right: .3em;
+}
+
+.wrap-check-53 .switch + label .switch-x-toggletext {
+  display: block;
+  font-weight: bold;
+  height: 15px;
+  overflow: hidden;
+  position: relative;
+  width: 25px;
+}
+
+.wrap-check-53 .switch + label .switch-x-unchecked,
+.wrap-check-53 .switch + label .switch-x-checked {
+  left: 0;
+  position: absolute;
+  top: 0;
+  -webkit-transition: opacity 0.125s ease-out, -webkit-transform 0.125s ease-out;
+  transition: opacity 0.125s ease-out, -webkit-transform 0.125s ease-out;
+  transition: transform 0.125s ease-out, opacity 0.125s ease-out;
+  transition: transform 0.125s ease-out, opacity 0.125s ease-out, -webkit-transform 0.125s ease-out;
+}
+
+.wrap-check-53 .switch + label .switch-x-unchecked {
+  opacity: 1;
+  -webkit-transform: none;
+  transform: none;
+}
+
+.wrap-check-53 .switch + label .switch-x-checked {
+  opacity: 0;
+  -webkit-transform: translate3d(0, 100%, 0);
+  transform: translate3d(0, 100%, 0);
+}
+
+.wrap-check-53 .switch + label .switch-x-hiddenlabel {
+  position: absolute;
+  visibility: hidden;
+}
+
+.wrap-check-53 .switch:checked + label::before {
+  background-color: 
+#ffb500;
+}
+
+.wrap-check-53 .switch:checked + label::after {
+  -webkit-transform: translate3d(10px, 0, 0);
+  transform: translate3d(10px, 0, 0);
+}
+
+.wrap-check-53 .switch:checked + label .switch-x-unchecked {
+  opacity: 0;
+  -webkit-transform: translate3d(0, -100%, 0);
+  transform: translate3d(0, -100%, 0);
+}
+
+.wrap-check-53 .switch:checked + label .switch-x-checked {
+  opacity: 1;
+  -webkit-transform: none;
+  transform: none;
+}
+
+/* Dark theme styles for DataGrid and Pagination */
+.dark-theme .MuiDataGrid-root {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+  border-color: #444 !important;
+}
+
+.dark-theme .MuiDataGrid-cell {
+  color: #ffffff !important;
+  border-bottom-color: #444 !important;
+}
+
+.dark-theme .MuiDataGrid-columnHeaders {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+  border-bottom-color: #444 !important;
+}
+
+.dark-theme .MuiDataGrid-columnHeader {
+  background-color: #1b6e95 !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-columnHeaderTitle {
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+.dark-theme .MuiDataGrid-row {
+  background-color: #1e1e1e !important;
+  border-bottom-color: #444 !important;
+}
+
+.dark-theme .MuiDataGrid-row:hover {
+  background-color: #2a2a2a !important;
+}
+
+.dark-theme .MuiDataGrid-row.Mui-selected {
+  background-color: #1b6e95 !important;
+}
+
+.dark-theme .MuiDataGrid-row.Mui-selected:hover {
+  background-color: #1b6e95 !important;
+}
+
+.dark-theme .MuiDataGrid-footerContainer {
+  background-color: #1e1e1e !important;
+  border-top-color: #444 !important;
+}
+
+.dark-theme .MuiTablePagination-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTablePagination-selectLabel,
+.dark-theme .MuiTablePagination-displayedRows {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTablePagination-select {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTablePagination-selectIcon {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTablePagination-actions .MuiIconButton-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTablePagination-actions .MuiIconButton-root.Mui-disabled {
+  color: #666 !important;
+}
+
+.dark-theme .MuiDataGrid-iconSeparator {
+  color: #666 !important;
+}
+
+.dark-theme .MuiDataGrid-sortIcon {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-menuIcon {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-filterIcon {
+  color: #ffffff !important;
+}
+
+/* Dark theme for toolbar */
+.dark-theme .MuiDataGrid-toolbarContainer {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid #444 !important;
+}
+
+.dark-theme .MuiDataGrid-toolbarContainer .MuiButton-root {
+  color: #90caf9 !important;
+}
+
+.dark-theme .MuiDataGrid-toolbarContainer .MuiButton-root:hover {
+  background-color: #2a2a2a !important;
+}
+
+/* Dark theme for filter panel */
+.dark-theme .MuiDataGrid-panel {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-panelHeader {
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-panelContent {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiDataGrid-filterForm {
+  background-color: #1e1e1e !important;
+}
+
+/* Dark theme for export menu */
+.dark-theme .MuiIconButton-root {
+  color: #90caf9 !important;
+}
+
+.dark-theme .MuiMenu-paper {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiMenuItem-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiMenuItem-root:hover {
+  background-color: #2a2a2a !important;
+}
+
+/* Dark theme for overlay */
+.dark-theme .MuiDataGrid-overlay {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* Dark theme for checkbox */
+.dark-theme .MuiCheckbox-root {
+  color: #90caf9 !important;
+}
+
+.dark-theme .MuiCheckbox-root.Mui-checked {
+  color: #90caf9 !important;
+}
+
+/* Dark theme for TextField month picker */
+.dark-theme .MuiTextField-root .MuiInputBase-root {
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiTextField-root .MuiInputLabel-root {
+  color: #90caf9 !important;
+}
+
+.dark-theme .MuiTextField-root .MuiOutlinedInput-notchedOutline {
+  border-color: #444 !important;
+}
+
+.dark-theme .MuiTextField-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #90caf9 !important;
+}
+
+.dark-theme .MuiTextField-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #90caf9 !important;
+}
+
+.dark-theme .MuiTextField-root .MuiInputLabel-root.Mui-focused {
+  color: #90caf9 !important;
+}
+
+

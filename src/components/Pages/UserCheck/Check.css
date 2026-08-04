@@ -1,0 +1,81 @@
+.wrap-check-20 *,
+.wrap-check-20 *::before,
+.wrap-check-20 *::after {
+  box-sizing: border-box;
+}
+
+.wrap-check-20 label {
+  display: block;
+  width: 20px; 
+  height: 20px; 
+  cursor: pointer;
+}
+
+.wrap-check-20 input {
+  visibility: hidden;
+  display: none;
+}
+
+.wrap-check-20 input:checked ~ .checkbox {
+  transform: rotate(45deg);
+  width: 10px; 
+  margin-left: 8px; 
+  border-color: #24c78e;
+  border-top-color: transparent;
+  border-left-color: transparent;
+  border-radius: 0;
+  border-width: 3px;
+}
+
+.wrap-check-20 .checkbox {
+  display: block;
+  width: inherit;
+  height: inherit;
+  border: 2px solid #434343; 
+  border-radius: 6px;
+  transition: all 0.375s;
+}
+
+/* Status labels */
+.status-approved {
+  background-color: #52c41a;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.status-pending {
+  background-color: #fa8c16;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.status-rejected {
+  background-color: #f5222d;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  font-weight: 500;
+}
+
+/* Dark theme status colors */
+.dark-theme .status-approved {
+  background-color: #73d13d !important;
+  color: white !important;
+}
+
+.dark-theme .status-pending {
+  background-color: #ffc53d !important;
+  color: white !important;
+}
+
+.dark-theme .status-rejected {
+  background-color: #f5222d !important;
+  color: white !important;
+}
